@@ -1,0 +1,6 @@
+.env
+gamenight_state.json
+gamenight_state.json.tmp
+__pycache__/
+.pytest_cache/
+voting_results/
